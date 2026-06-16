@@ -1,0 +1,2 @@
+Place your custom background music files here if you want to replace the default happy birthday song!
+Supports .mp3, .wav, etc.

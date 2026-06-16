@@ -1,0 +1,4 @@
+Paste Yati Singh's videos inside this folder (assets/videos).
+The website will automatically load and showcase them!
+Format supported: .mp4, .webm, etc.
+(Preferably 3 to 4 short videos)

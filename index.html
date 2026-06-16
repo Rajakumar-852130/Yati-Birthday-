@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 4th Birthday Yati Singh! 🎂✨</title>
+  <!-- Google Fonts for Playful Rounded Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- 3D Rotating Background Elements -->
+  <div class="background-3d-orbit" id="bg-3d-orbit">
+    <div class="floating-3d-item item-gift-1">🎁</div>
+    <div class="floating-3d-item item-cake-1">🎂</div>
+    <div class="floating-3d-item item-balloon-1">🎈</div>
+    <div class="floating-3d-item item-star-1">⭐</div>
+    <div class="floating-3d-item item-star-2">✨</div>
+    <div class="floating-3d-item item-gift-2">🎁</div>
+    <div class="floating-3d-item item-balloon-2">🎈</div>
+    <div class="floating-3d-item item-crown">👑</div>
+    <div class="floating-3d-item item-lollipop">🍭</div>
+    <div class="floating-3d-item item-star-3">⭐</div>
+  </div>
+
+  <!-- Desktop Header Tabs (Now with 4 separated tabs) -->
+  <header class="desktop-header">
+    <div class="logo">🎉 Yati's Day</div>
+    <nav class="desktop-nav">
+      <button class="nav-tab-btn active" data-target="home-panel"><i class="fas fa-home"></i> Home</button>
+      <button class="nav-tab-btn" data-target="photos-panel"><i class="fas fa-camera"></i> Photos</button>
+      <button class="nav-tab-btn" data-target="videos-panel"><i class="fas fa-video"></i> Videos</button>
+      <button class="nav-tab-btn" data-target="wishes-panel"><i class="fas fa-envelope-open-text"></i> Wish Wall</button>
+    </nav>
+  </header>
+
+  <!-- Main Multi-Panel Viewport -->
+  <main class="main-viewport">
+
+    <!-- PANEL 1: HOME PANEL -->
+    <div id="home-panel" class="tab-panel active">
+      
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <div class="sparkles-container"></div>
+        <div class="title-container">
+          <h2 class="sub-greeting">June 17 Celebration! ✨</h2>
+          <h1 class="main-title">Yati Singh turns <span class="age-badge">4</span>!</h1>
+          <p class="intro-text">Welcome to the magical, 3D animated birthday kingdom of our little princess. 👑💖</p>
+        </div>
+
+        <!-- Live Countdown -->
+        <div class="countdown-wrapper">
+          <div class="countdown-card">
+            <span id="days" class="time-num">00</span>
+            <span class="time-label">Days</span>
+          </div>
+          <div class="countdown-card">
+            <span id="hours" class="time-num">00</span>
+            <span class="time-label">Hours</span>
+          </div>
+          <div class="countdown-card">
+            <span id="minutes" class="time-num">00</span>
+            <span class="time-label">Mins</span>
+          </div>
+          <div class="countdown-card">
+            <span id="seconds" class="time-num">00</span>
+            <span class="time-label">Secs</span>
+          </div>
+        </div>
+
+        <div class="manual-trigger-wrapper">
+          <button id="celebrate-now-btn" class="primary-btn pulse pink">
+            <i class="fas fa-gift"></i> Start 3D Celebration!
+          </button>
+        </div>
+      </section>
+
+      <!-- Celebration Banner -->
+      <div id="celebration-banner" class="celebration-banner hidden">
+        <div class="banner-content">
+          <h2>🎂 HAPPY 4TH BIRTHDAY YATI! 🎂</h2>
+          <p>Wishing you infinite toys, laughter, and magical adventures! 🦄✨🎁</p>
+        </div>
+      </div>
+
+      <!-- 3D FEATURED PHOTO FRAME (Highlighted top photos) -->
+      <section class="featured-3d-section card-box">
+        <div class="card-header">
+          <h2>💖 Our Little Princess 💖</h2>
+          <p>Hover on PC to tilt in 3D. Highlighted memories of Yati!</p>
+        </div>
+        
+        <div class="featured-3d-container">
+          <!-- Photo 1: Fairy Wings (Landscape) -->
+          <div class="featured-3d-card tilt-card" id="featured-card-1">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="assets/images/featured1.jpg.jpeg" alt="Yati Fairy Wings" id="featured-img-1">
+                <div class="card-label">✨ Little Fairy Yati ✨</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Photo 2: Shoulder Ride (Portrait) -->
+          <div class="featured-3d-card tilt-card" id="featured-card-2">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="assets/images/featured2.jpg.jpeg" alt="Yati Shoulder Ride" id="featured-img-2">
+                <div class="card-label">🌊 Fun Water Park Day 🌊</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Magical Gift Box Section -->
+      <section id="gift-box-section" class="card-box gift-section">
+        <div class="card-header">
+          <h2>🎁 Open Your Magical Gift! 🎁</h2>
+          <p>Tap the gift box to reveal a special surprise!</p>
+        </div>
+        <div class="gift-scene">
+          <div class="gift-box" id="magic-gift-box">
+            <div class="gift-lid">
+              <div class="gift-bow"></div>
+            </div>
+            <div class="gift-body"></div>
+            <div class="gift-surprise hidden" id="gift-surprise">
+              <img src="assets/images/featured1.jpg.jpeg" alt="Surprise" class="surprise-img">
+              <div class="surprise-text">Happy Birthday Princess! 💖</div>
+            </div>
+          </div>
+        </div>
+        <div class="gift-hint">Tap to unbox!</div>
+      </section>
+
+      <!-- Interactive Cake Section -->
+      <section id="cake-section" class="cake-section card-box">
+        <div class="card-header">
+          <h2>🎂 Blow Yati's Candles! 🎂</h2>
+          <p>Blow out the 4 candles (tap/click them) to start the 3D celebration!</p>
+        </div>
+
+        <div class="cake-container">
+          <div class="candles-wrapper">
+            <div class="candle active" id="candle-1">
+              <div class="flame"></div>
+              <div class="smoke hidden"></div>
+              <div class="wax"></div>
+            </div>
+            <div class="candle active" id="candle-2">
+              <div class="flame"></div>
+              <div class="smoke hidden"></div>
+              <div class="wax"></div>
+            </div>
+            <div class="candle active" id="candle-3">
+              <div class="flame"></div>
+              <div class="smoke hidden"></div>
+              <div class="wax"></div>
+            </div>
+            <div class="candle active" id="candle-4">
+              <div class="flame"></div>
+              <div class="smoke hidden"></div>
+              <div class="wax"></div>
+            </div>
+          </div>
+
+          <div class="cake">
+            <div class="frosting-layer top-layer"></div>
+            <div class="cream-layer"></div>
+            <div class="frosting-layer middle-layer"></div>
+            <div class="cream-layer"></div>
+            <div class="frosting-layer bottom-layer"></div>
+            <div class="cake-stand"></div>
+          </div>
+        </div>
+
+        <div class="cake-status">
+          <span id="cake-wishes-text">Candles glowing: 4/4. Tap to blow!</span>
+        </div>
+      </section>
+
+      <!-- Balloon Game Section -->
+      <section id="balloon-game" class="balloon-game card-box">
+        <div class="card-header">
+          <h2>🎈 Interactive Balloon Popping! 🎈</h2>
+          <p>Pop floating balloons to raise the birthday score!</p>
+        </div>
+
+        <div class="game-container" id="game-container">
+          <div class="game-instructions" id="game-instructions">
+            <button id="start-game-btn" class="primary-btn green">
+              <i class="fas fa-play"></i> Start Balloon Game
+            </button>
+          </div>
+          <div class="game-score-board hidden" id="game-score-board">
+            <span class="score-label">Balloons Popped: <strong id="score-val">0</strong></span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- PANEL 2: PHOTOS PANEL -->
+    <div id="photos-panel" class="tab-panel">
+      <section class="gallery-sub-section card-box">
+        <div class="card-header">
+          <h2>📸 Sweet Photos Collection 📸</h2>
+          <p>Tap a photo to trigger a magical sparkle explosion!</p>
+        </div>
+        <div id="photos-grid" class="gallery-grid-split">
+          <!-- Injected via JS -->
+        </div>
+
+        <div class="card-header" style="margin-top: 40px;">
+          <h2>🎠 3D Photo Carousel 🎠</h2>
+          <p>Swipe left or right to spin the magical photo carousel. Tap to view!</p>
+        </div>
+        <!-- 3D Carousel Container -->
+        <div class="carousel-scene">
+          <div class="carousel-track" id="photo-carousel">
+            <!-- Carousel items injected via JS -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PANEL 3: VIDEOS PANEL -->
+    <div id="videos-panel" class="tab-panel">
+      <section class="gallery-sub-section card-box">
+        <div class="card-header">
+          <h2>🎥 Fun Videos Playroom 🎥</h2>
+          <p>Click on any video to stream the full moment!</p>
+        </div>
+        <div id="videos-grid" class="gallery-grid-split">
+          <!-- Injected via JS -->
+        </div>
+      </section>
+    </div>
+
+    <!-- PANEL 4: WISHES PANEL -->
+    <div id="wishes-panel" class="tab-panel">
+      <section id="wishes-board" class="wishes-section card-box">
+        <div class="card-header">
+          <h2>💌 Write a Birthday Wish 💌</h2>
+          <p>Leave your blessings for Yati. They will stay on the wall forever!</p>
+        </div>
+
+        <!-- Wish Form -->
+        <form id="wish-form" class="wish-form">
+          <div class="form-row">
+            <input type="text" id="wish-name" placeholder="Your Name" required autocomplete="off">
+            <div class="color-picker">
+              <label>Select Card Color:</label>
+              <div class="color-options">
+                <span class="color-dot active" data-color="#ff9eb5" style="background-color: #ff9eb5;"></span>
+                <span class="color-dot" data-color="#ffc3a0" style="background-color: #ffc3a0;"></span>
+                <span class="color-dot" data-color="#ffea7a" style="background-color: #ffea7a;"></span>
+                <span class="color-dot" data-color="#a0e7e5" style="background-color: #a0e7e5;"></span>
+                <span class="color-dot" data-color="#b6ffd6" style="background-color: #b6ffd6;"></span>
+                <span class="color-dot" data-color="#c5a3ff" style="background-color: #c5a3ff;"></span>
+              </div>
+            </div>
+          </div>
+          <textarea id="wish-text" rows="3" placeholder="Dear Yati, Happy Birthday!..." required></textarea>
+          <button type="submit" class="primary-btn pink">
+            <i class="fas fa-paper-plane"></i> Post Your Blessing
+          </button>
+        </form>
+
+        <!-- Wishes Wall -->
+        <div id="wishes-wall" class="wishes-wall">
+          <!-- Dynamically loaded -->
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Mobile Bottom Tab Navigation (4 separated tabs) -->
+  <nav class="mobile-bottom-nav">
+    <button class="nav-tab-btn active" data-target="home-panel">
+      <i class="fas fa-home"></i>
+      <span>Home</span>
+    </button>
+    <button class="nav-tab-btn" data-target="photos-panel">
+      <i class="fas fa-camera"></i>
+      <span>Photos</span>
+    </button>
+    <button class="nav-tab-btn" data-target="videos-panel">
+      <i class="fas fa-video"></i>
+      <span>Videos</span>
+    </button>
+    <button class="nav-tab-btn" data-target="wishes-panel">
+      <i class="fas fa-envelope-open-text"></i>
+      <span>Wishes</span>
+    </button>
+  </nav>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox-modal hidden">
+    <span class="close-lightbox" id="close-lightbox">&times;</span>
+    <button class="lightbox-nav prev" id="prev-lightbox"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-nav next" id="next-lightbox"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <div id="lightbox-media-container"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Audio Elements -->
+  <audio id="birthday-song-audio" loop>
+    <source src="assets/audio/birthday-song.mp3" type="audio/mp3">
+    <source src="https://archive.org/download/happybirthday_202003/Happy%20Birthday.mp3" type="audio/mp3">
+  </audio>
+  <audio id="pop-sound" src="https://assets.mixkit.co/active_storage/sfx/2017/2017-84.wav" preload="auto"></audio>
+  <audio id="blow-sound" src="https://assets.mixkit.co/active_storage/sfx/2056/2056-84.wav" preload="auto"></audio>
+  <audio id="applause-sound" src="https://assets.mixkit.co/active_storage/sfx/1435/1435-84.wav" preload="auto"></audio>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Neon Magic Wand Canvas -->
+  <canvas id="neon-canvas"></canvas>
+
+  <!-- Sparkles/Emoji canvas layer -->
+  <div class="sparkles-layer" id="sparkles-layer"></div>
+
+  <!-- Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
